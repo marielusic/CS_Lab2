@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\Quartus\MEGA_Torsukova_SM\simulation\qsim
+vMEGA_Torsukova_SM
+Z1 !s100 ?7Vm9kjENDH=VRfUG=b?J1
+Z2 IfIalOTLN4jXJSBkdDLUg]0
+Z3 VHI5RoE7LM`fR5SnSK<feV0
+Z4 dD:\Quartus\MEGA_Torsukova_SM\simulation\qsim
+Z5 w1781438716
+Z6 8MEGA_Torsukova_SM.vo
+Z7 FMEGA_Torsukova_SM.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|MEGA_Torsukova_SM.vo|
+Z10 o-work work -O0
+Z11 n@m@e@g@a_@torsukova_@s@m
+!i10b 1
+!s85 0
+Z12 !s108 1781438717.108000
+Z13 !s107 MEGA_Torsukova_SM.vo|
+!s101 -O0
+vMEGA_Torsukova_SM_vlg_check_tst
+!i10b 1
+Z14 !s100 99iB]OmD[U:VWbIT9iHdH1
+Z15 IHBiP_H7Fh=?BO1N77YX0z1
+Z16 VJQR]<WK392YmQ6JIM;>oX3
+R4
+Z17 w1781438715
+Z18 8Waveform.vwf.vt
+Z19 FWaveform.vwf.vt
+L0 99
+R8
+r1
+!s85 0
+31
+Z20 !s108 1781438717.323000
+Z21 !s107 Waveform.vwf.vt|
+Z22 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R10
+Z23 n@m@e@g@a_@torsukova_@s@m_vlg_check_tst
+vMEGA_Torsukova_SM_vlg_sample_tst
+!i10b 1
+Z24 !s100 N6`6BPa]z4M`<@_V`QeF10
+Z25 I:NLij3Kk1`k;0=3Wj0hdI0
+Z26 VWPeO8_mMMAQP7hH4hoE@G1
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@m@e@g@a_@torsukova_@s@m_vlg_sample_tst
+vMEGA_Torsukova_SM_vlg_vec_tst
+!i10b 1
+Z28 !s100 lE`5k7zDHaVU?TkaJJ7<22
+Z29 I^A]0J6f=U1HflFN]QA>?20
+Z30 V]^>J4OLzgoiBBlEU2Kf?C1
+R4
+R17
+R18
+R19
+Z31 L0 491
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z32 n@m@e@g@a_@torsukova_@s@m_vlg_vec_tst
